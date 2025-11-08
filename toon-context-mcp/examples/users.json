@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "role": "admin",
+      "status": "active",
+      "created": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "role": "user",
+      "status": "active",
+      "created": "2024-02-20"
+    },
+    {
+      "id": 3,
+      "name": "Carol Davis",
+      "email": "carol@example.com",
+      "role": "user",
+      "status": "inactive",
+      "created": "2024-01-10"
+    },
+    {
+      "id": 4,
+      "name": "David Wilson",
+      "email": "david@example.com",
+      "role": "moderator",
+      "status": "active",
+      "created": "2024-03-05"
+    },
+    {
+      "id": 5,
+      "name": "Emma Brown",
+      "email": "emma@example.com",
+      "role": "user",
+      "status": "active",
+      "created": "2024-02-15"
+    }
+  ]
+}

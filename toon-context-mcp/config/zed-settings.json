@@ -1,0 +1,14 @@
+{
+  "context_servers": {
+    "toon-context": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/toon-context-mcp/build/index.js"
+      ],
+      "env": {
+        "TOON_THRESHOLD": "0.7",
+        "AUTO_CONVERT": "true"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "company": {
+    "name": "TechCorp",
+    "founded": 2015,
+    "locations": [
+      {
+        "city": "San Francisco",
+        "country": "USA",
+        "employees": {
+          "engineering": 50,
+          "sales": 20,
+          "support": 15
+        }
+      },
+      {
+        "city": "London",
+        "country": "UK",
+        "employees": {
+          "engineering": 30,
+          "sales": 25,
+          "support": 10
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "Product A",
+        "version": "2.5.1",
+        "features": ["auth", "api", "dashboard"],
+        "pricing": {
+          "basic": 10,
+          "pro": 50,
+          "enterprise": 200
+        }
+      },
+      {
+        "name": "Product B",
+        "version": "1.0.0",
+        "features": ["widgets", "themes"],
+        "pricing": {
+          "basic": 5,
+          "pro": 25
+        }
+      }
+    ]
+  }
+}

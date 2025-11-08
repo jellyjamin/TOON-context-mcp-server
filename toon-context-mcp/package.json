@@ -1,0 +1,33 @@
+{
+  "name": "toon-context-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for transparent TOON context optimization",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "toon-context-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "inspector": "node build/inspector.js"
+  },
+  "keywords": [
+    "mcp",
+    "toon",
+    "context",
+    "token-efficiency",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@toon-format/toon": "^0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
